@@ -1,0 +1,521 @@
+2025-11-30 07:37:55,459 - PetSalesSystem - INFO - 系统启动
+2025-11-30 07:38:55,195 - PetSalesSystem - INFO - 系统启动
+2025-11-30 07:39:39,871 - PetSalesSystem - INFO - 系统启动
+2025-11-30 07:40:46,873 - PetSalesSystem - INFO - 系统启动
+2025-11-30 07:41:48,329 - PetSalesSystem - INFO - 系统启动
+2025-11-30 07:43:14,120 - PetSalesSystem - INFO - 系统启动
+2025-11-30 07:43:35,067 - PetSalesSystem - INFO - 系统启动
+2025-11-30 07:43:58,727 - PetSalesSystem - INFO - 系统启动
+2025-11-30 07:58:30,963 - PetSalesSystem - INFO - 系统启动
+2025-11-30 08:17:51,820 - PetSalesSystem - INFO - 系统启动
+2025-11-30 08:33:49,054 - PetSalesSystem - INFO - 系统启动
+2025-11-30 18:50:28,807 - PetSalesSystem - INFO - 系统启动
+2025-11-30 18:54:05,462 - PetSalesSystem - INFO - 系统启动
+2025-11-30 18:59:08,943 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:01:16,060 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:01:30,220 - PetSalesSystem - INFO - 用户 admin 登录成功
+2025-11-30 19:11:32,278 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:12:29,618 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:14:35,200 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:16:46,676 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:18:21,939 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:18:44,179 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:20:01,208 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:24:35,194 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:25:47,861 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:48:27,604 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:48:37,149 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:48:47,517 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:49:08,032 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:52:25,619 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:53:14,170 - PetSalesSystem - INFO - 系统启动
+2025-11-30 19:56:33,795 - PetSalesSystem - INFO - 系统启动
+2025-11-30 20:06:50,957 - PetSalesSystem - INFO - 系统启动
+2025-11-30 20:10:55,021 - PetSalesSystem - INFO - 系统启动
+2025-11-30 20:15:54,263 - PetSalesSystem - INFO - 系统启动
+2025-11-30 20:17:36,843 - PetSalesSystem - INFO - 系统启动
+2025-11-30 20:19:18,204 - PetSalesSystem - INFO - 系统启动
+2025-11-30 20:20:15,882 - PetSalesSystem - INFO - 系统启动
+2025-11-30 20:20:35,127 - PetSalesSystem - INFO - 系统启动
+2025-11-30 20:21:30,886 - PetSalesSystem - INFO - 系统启动
+2025-11-30 20:21:55,558 - PetSalesSystem - INFO - 系统启动
+2025-11-30 21:15:23,610 - PetSalesSystem - INFO - 系统启动
+2025-11-30 21:20:18,700 - PetSalesSystem - INFO - 用户 admin 登录成功
+2025-11-30 21:26:36,103 - PetSalesSystem - INFO - 系统启动
+2025-11-30 21:33:38,436 - PetSalesSystem - INFO - 系统启动
+2025-11-30 21:37:55,729 - PetSalesSystem - INFO - 系统启动
+2025-11-30 21:56:57,573 - PetSalesSystem - INFO - 系统启动
+2025-11-30 22:03:10,384 - PetSalesSystem - INFO - 系统启动
+2025-11-30 22:03:10,430 - PetSalesSystem - INFO - 自动备份线程启动
+2025-11-30 22:03:10,433 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:16:27,342 - PetSalesSystem - INFO - 系统启动
+2025-11-30 22:16:27,357 - PetSalesSystem - INFO - 自动备份线程启动
+2025-11-30 22:16:27,411 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:16:39,348 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT COUNT(*), MAX(attempt_time) FROM login_attempts 
+            WHERE username = ? AND is_success = 0 AND attempt_time >= ?
+        ，参数: ('admin', '2025-11-30 10:16:39')
+2025-11-30 22:16:39,350 - PetSalesSystem - INFO - 查询执行成功: SELECT id, username, real_name, role, password FROM users WHERE username = ? AND status = 1，参数: ('admin',)
+2025-11-30 22:16:39,359 - PetSalesSystem - INFO - 更新执行成功: INSERT INTO login_attempts (username, attempt_time, is_success, ip_address) VALUES (?, ?, ?, ?)，参数: ('admin', '2025-11-30 22:16:39', 0, None)，影响行数: 1
+2025-11-30 22:16:39,360 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT COUNT(*) FROM login_attempts 
+            WHERE username = ? AND is_success = 0 AND attempt_time >= ?
+        ，参数: ('admin', '2025-11-30 10:16:39')
+2025-11-30 22:16:42,820 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT COUNT(*), MAX(attempt_time) FROM login_attempts 
+            WHERE username = ? AND is_success = 0 AND attempt_time >= ?
+        ，参数: ('admin', '2025-11-30 10:16:42')
+2025-11-30 22:16:42,821 - PetSalesSystem - INFO - 查询执行成功: SELECT id, username, real_name, role, password FROM users WHERE username = ? AND status = 1，参数: ('admin',)
+2025-11-30 22:16:42,825 - PetSalesSystem - INFO - 更新执行成功: INSERT INTO login_attempts (username, attempt_time, is_success, ip_address) VALUES (?, ?, ?, ?)，参数: ('admin', '2025-11-30 22:16:42', 0, None)，影响行数: 1
+2025-11-30 22:16:42,826 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT COUNT(*) FROM login_attempts 
+            WHERE username = ? AND is_success = 0 AND attempt_time >= ?
+        ，参数: ('admin', '2025-11-30 10:16:42')
+2025-11-30 22:16:48,444 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT COUNT(*), MAX(attempt_time) FROM login_attempts 
+            WHERE username = ? AND is_success = 0 AND attempt_time >= ?
+        ，参数: ('admin', '2025-11-30 10:16:48')
+2025-11-30 22:16:48,447 - PetSalesSystem - INFO - 查询执行成功: SELECT id, username, real_name, role, password FROM users WHERE username = ? AND status = 1，参数: ('admin',)
+2025-11-30 22:16:48,450 - PetSalesSystem - INFO - 更新执行成功: INSERT INTO login_attempts (username, attempt_time, is_success, ip_address) VALUES (?, ?, ?, ?)，参数: ('admin', '2025-11-30 22:16:48', 0, None)，影响行数: 1
+2025-11-30 22:16:48,451 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT COUNT(*) FROM login_attempts 
+            WHERE username = ? AND is_success = 0 AND attempt_time >= ?
+        ，参数: ('admin', '2025-11-30 10:16:48')
+2025-11-30 22:18:33,358 - PetSalesSystem - INFO - 查询执行成功: SELECT id, username, password FROM users，参数: None
+2025-11-30 22:18:33,452 - PetSalesSystem - INFO - 更新执行成功: UPDATE users SET password = ?, updated_at = ? WHERE username = ?，参数: ('scrypt:32768:8:1$35LHfaVATZTyJzcI$ba2089ceb82d68ece9cbc3cea969f1ca5974e639c13fa635f01a8276744b72afdee823ca9ec6dea41efbc08161073bd6bdf791cfa2f8fa1611c5a2235d794cda', '2025-11-30 22:18:33', 'admin')，影响行数: 1
+2025-11-30 22:21:39,782 - PetSalesSystem - INFO - 系统启动
+2025-11-30 22:21:39,799 - PetSalesSystem - INFO - 自动备份线程启动
+2025-11-30 22:21:39,847 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:21:51,822 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT COUNT(*), MAX(attempt_time) FROM login_attempts 
+            WHERE username = ? AND is_success = 0 AND attempt_time >= ?
+        ，参数: ('admin', '2025-11-30 10:21:51')
+2025-11-30 22:21:51,825 - PetSalesSystem - INFO - 查询执行成功: SELECT id, username, real_name, role, password FROM users WHERE username = ? AND status = 1，参数: ('admin',)
+2025-11-30 22:21:52,132 - PetSalesSystem - INFO - 更新执行成功: DELETE FROM login_attempts WHERE username = ?，参数: ('admin',)，影响行数: 4
+2025-11-30 22:21:52,136 - PetSalesSystem - INFO - 更新执行成功: INSERT INTO login_attempts (username, attempt_time, is_success, ip_address) VALUES (?, ?, ?, ?)，参数: ('admin', '2025-11-30 22:21:52', 1, None)，影响行数: 1
+2025-11-30 22:21:52,204 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.purchase_price, p.selling_price, p.stock_quantity, p.status
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE 1=1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:21:52,206 - PetSalesSystem - INFO - 查询执行成功: SELECT id, name FROM product_categories ORDER BY name，参数: None
+2025-11-30 22:21:52,210 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, customer_code, name, contact_person, phone, email, address, level, credit_limit, status
+            FROM customers
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:21:52,224 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT sr.id, sr.return_code, so.order_code, c.name, sr.return_date, sr.total_amount, 
+                   sr.return_reason, sr.audit_status, sr.process_status
+            FROM sales_returns sr
+            LEFT JOIN sales_orders so ON sr.order_id = so.id
+            LEFT JOIN customers c ON sr.customer_id = c.id
+            WHERE 1=1
+         ORDER BY sr.id DESC，参数: []
+2025-11-30 22:21:52,226 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT so.id, so.order_code, c.name, so.order_date, so.total_amount, so.discount, 
+                   so.actual_amount, so.payment_status, so.order_status
+            FROM sales_orders so
+            LEFT JOIN customers c ON so.customer_id = c.id
+            WHERE 1=1
+         ORDER BY so.id DESC，参数: []
+2025-11-30 22:21:52,229 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.stock_quantity, p.min_stock
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE p.status = 1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:21:52,242 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT product_code, name, spec, unit, stock_quantity, min_stock, updated_at
+            FROM products
+            WHERE 1=1
+         ORDER BY name，参数: []
+2025-11-30 22:21:52,246 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address,
+                   COUNT(DISTINCT so.id) as order_count,
+                   COALESCE(SUM(so.actual_amount), 0) as total_amount,
+                   MAX(so.order_date) as last_order_date
+            FROM customers c
+            LEFT JOIN sales_orders so ON c.id = so.customer_id
+            WHERE 1=1
+         GROUP BY c.id, c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address ORDER BY total_amount DESC，参数: []
+2025-11-30 22:21:52,253 - PetSalesSystem - INFO - 查询执行成功: SELECT id, param_key, param_value, param_name, param_desc FROM system_params ORDER BY id，参数: None
+2025-11-30 22:21:52,260 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:21:52,260 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_interval'，参数: None
+2025-11-30 22:21:52,261 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_time'，参数: None
+2025-11-30 22:21:52,262 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'backup_retention_days'，参数: None
+2025-11-30 22:21:52,267 - PetSalesSystem - INFO - 查询执行成功: SELECT id, backup_file, backup_size, backup_time, backup_status FROM backup_records ORDER BY id DESC，参数: None
+2025-11-30 22:21:52,270 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, username, real_name, role, status, created_at, updated_at
+            FROM users
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:21:54,553 - PetSalesSystem - INFO - 用户 admin 登录成功
+2025-11-30 22:21:56,204 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.purchase_price, p.selling_price, p.stock_quantity, p.status
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE 1=1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:21:56,206 - PetSalesSystem - INFO - 查询执行成功: SELECT id, name FROM product_categories ORDER BY name，参数: None
+2025-11-30 22:21:56,210 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, customer_code, name, contact_person, phone, email, address, level, credit_limit, status
+            FROM customers
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:21:56,215 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT sr.id, sr.return_code, so.order_code, c.name, sr.return_date, sr.total_amount, 
+                   sr.return_reason, sr.audit_status, sr.process_status
+            FROM sales_returns sr
+            LEFT JOIN sales_orders so ON sr.order_id = so.id
+            LEFT JOIN customers c ON sr.customer_id = c.id
+            WHERE 1=1
+         ORDER BY sr.id DESC，参数: []
+2025-11-30 22:21:56,217 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT so.id, so.order_code, c.name, so.order_date, so.total_amount, so.discount, 
+                   so.actual_amount, so.payment_status, so.order_status
+            FROM sales_orders so
+            LEFT JOIN customers c ON so.customer_id = c.id
+            WHERE 1=1
+         ORDER BY so.id DESC，参数: []
+2025-11-30 22:21:56,220 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.stock_quantity, p.min_stock
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE p.status = 1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:21:56,226 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT product_code, name, spec, unit, stock_quantity, min_stock, updated_at
+            FROM products
+            WHERE 1=1
+         ORDER BY name，参数: []
+2025-11-30 22:21:56,229 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address,
+                   COUNT(DISTINCT so.id) as order_count,
+                   COALESCE(SUM(so.actual_amount), 0) as total_amount,
+                   MAX(so.order_date) as last_order_date
+            FROM customers c
+            LEFT JOIN sales_orders so ON c.id = so.customer_id
+            WHERE 1=1
+         GROUP BY c.id, c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address ORDER BY total_amount DESC，参数: []
+2025-11-30 22:21:56,236 - PetSalesSystem - INFO - 查询执行成功: SELECT id, param_key, param_value, param_name, param_desc FROM system_params ORDER BY id，参数: None
+2025-11-30 22:21:56,241 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:21:56,242 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_interval'，参数: None
+2025-11-30 22:21:56,243 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_time'，参数: None
+2025-11-30 22:21:56,244 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'backup_retention_days'，参数: None
+2025-11-30 22:21:56,246 - PetSalesSystem - INFO - 查询执行成功: SELECT id, backup_file, backup_size, backup_time, backup_status FROM backup_records ORDER BY id DESC，参数: None
+2025-11-30 22:21:56,248 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, username, real_name, role, status, created_at, updated_at
+            FROM users
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:22:24,565 - PetSalesSystem - INFO - 查询执行成功: SELECT id, name FROM product_categories ORDER BY name，参数: None
+2025-11-30 22:22:55,883 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.product_code, p.name, p.spec, p.unit, 
+                   SUM(sod.quantity) as sales_quantity, 
+                   SUM(sod.subtotal) as sales_amount,
+                   AVG(sod.unit_price) as avg_price
+            FROM sales_order_details sod
+            JOIN sales_orders so ON sod.order_id = so.id
+            JOIN products p ON sod.product_id = p.id
+            WHERE so.order_date BETWEEN ? AND ?
+            GROUP BY p.id, p.product_code, p.name, p.spec, p.unit
+            ORDER BY sales_amount DESC
+        ，参数: ('2025-10-30', '2025-11-30')
+2025-11-30 22:26:48,228 - PetSalesSystem - INFO - 系统启动
+2025-11-30 22:26:48,242 - PetSalesSystem - INFO - 自动备份线程启动
+2025-11-30 22:26:48,290 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:26:59,678 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT COUNT(*), MAX(attempt_time) FROM login_attempts 
+            WHERE username = ? AND is_success = 0 AND attempt_time >= ?
+        ，参数: ('admin', '2025-11-30 10:26:59')
+2025-11-30 22:26:59,681 - PetSalesSystem - INFO - 查询执行成功: SELECT id, username, real_name, role, password FROM users WHERE username = ? AND status = 1，参数: ('admin',)
+2025-11-30 22:27:00,009 - PetSalesSystem - INFO - 更新执行成功: DELETE FROM login_attempts WHERE username = ?，参数: ('admin',)，影响行数: 1
+2025-11-30 22:27:00,014 - PetSalesSystem - INFO - 更新执行成功: INSERT INTO login_attempts (username, attempt_time, is_success, ip_address) VALUES (?, ?, ?, ?)，参数: ('admin', '2025-11-30 22:27:00', 1, None)，影响行数: 1
+2025-11-30 22:27:00,123 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.purchase_price, p.selling_price, p.stock_quantity, p.status
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE 1=1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:27:00,126 - PetSalesSystem - INFO - 查询执行成功: SELECT id, name FROM product_categories ORDER BY name，参数: None
+2025-11-30 22:27:00,131 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, customer_code, name, contact_person, phone, email, address, level, credit_limit, status
+            FROM customers
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:27:00,149 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT sr.id, sr.return_code, so.order_code, c.name, sr.return_date, sr.total_amount, 
+                   sr.return_reason, sr.audit_status, sr.process_status
+            FROM sales_returns sr
+            LEFT JOIN sales_orders so ON sr.order_id = so.id
+            LEFT JOIN customers c ON sr.customer_id = c.id
+            WHERE 1=1
+         ORDER BY sr.id DESC，参数: []
+2025-11-30 22:27:00,151 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT so.id, so.order_code, c.name, so.order_date, so.total_amount, so.discount, 
+                   so.actual_amount, so.payment_status, so.order_status
+            FROM sales_orders so
+            LEFT JOIN customers c ON so.customer_id = c.id
+            WHERE 1=1
+         ORDER BY so.id DESC，参数: []
+2025-11-30 22:27:00,156 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.stock_quantity, p.min_stock
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE p.status = 1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:27:00,173 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT product_code, name, spec, unit, stock_quantity, min_stock, updated_at
+            FROM products
+            WHERE 1=1
+         ORDER BY name，参数: []
+2025-11-30 22:27:00,181 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address,
+                   COUNT(DISTINCT so.id) as order_count,
+                   COALESCE(SUM(so.actual_amount), 0) as total_amount,
+                   MAX(so.order_date) as last_order_date
+            FROM customers c
+            LEFT JOIN sales_orders so ON c.id = so.customer_id
+            WHERE 1=1
+         GROUP BY c.id, c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address ORDER BY total_amount DESC，参数: []
+2025-11-30 22:27:00,193 - PetSalesSystem - INFO - 查询执行成功: SELECT id, param_key, param_value, param_name, param_desc FROM system_params ORDER BY id，参数: None
+2025-11-30 22:27:00,201 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:27:00,203 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_interval'，参数: None
+2025-11-30 22:27:00,205 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_time'，参数: None
+2025-11-30 22:27:00,207 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'backup_retention_days'，参数: None
+2025-11-30 22:27:00,214 - PetSalesSystem - INFO - 查询执行成功: SELECT id, backup_file, backup_size, backup_time, backup_status FROM backup_records ORDER BY id DESC，参数: None
+2025-11-30 22:27:00,216 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, username, real_name, role, status, created_at, updated_at
+            FROM users
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:27:00,316 - PetSalesSystem - INFO - 用户 admin 登录成功
+2025-11-30 22:27:02,333 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.purchase_price, p.selling_price, p.stock_quantity, p.status
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE 1=1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:27:02,335 - PetSalesSystem - INFO - 查询执行成功: SELECT id, name FROM product_categories ORDER BY name，参数: None
+2025-11-30 22:27:02,339 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, customer_code, name, contact_person, phone, email, address, level, credit_limit, status
+            FROM customers
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:27:02,346 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT sr.id, sr.return_code, so.order_code, c.name, sr.return_date, sr.total_amount, 
+                   sr.return_reason, sr.audit_status, sr.process_status
+            FROM sales_returns sr
+            LEFT JOIN sales_orders so ON sr.order_id = so.id
+            LEFT JOIN customers c ON sr.customer_id = c.id
+            WHERE 1=1
+         ORDER BY sr.id DESC，参数: []
+2025-11-30 22:27:02,349 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT so.id, so.order_code, c.name, so.order_date, so.total_amount, so.discount, 
+                   so.actual_amount, so.payment_status, so.order_status
+            FROM sales_orders so
+            LEFT JOIN customers c ON so.customer_id = c.id
+            WHERE 1=1
+         ORDER BY so.id DESC，参数: []
+2025-11-30 22:27:02,352 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.stock_quantity, p.min_stock
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE p.status = 1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:27:02,358 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT product_code, name, spec, unit, stock_quantity, min_stock, updated_at
+            FROM products
+            WHERE 1=1
+         ORDER BY name，参数: []
+2025-11-30 22:27:02,362 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address,
+                   COUNT(DISTINCT so.id) as order_count,
+                   COALESCE(SUM(so.actual_amount), 0) as total_amount,
+                   MAX(so.order_date) as last_order_date
+            FROM customers c
+            LEFT JOIN sales_orders so ON c.id = so.customer_id
+            WHERE 1=1
+         GROUP BY c.id, c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address ORDER BY total_amount DESC，参数: []
+2025-11-30 22:27:02,369 - PetSalesSystem - INFO - 查询执行成功: SELECT id, param_key, param_value, param_name, param_desc FROM system_params ORDER BY id，参数: None
+2025-11-30 22:27:02,374 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:27:02,375 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_interval'，参数: None
+2025-11-30 22:27:02,376 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_time'，参数: None
+2025-11-30 22:27:02,377 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'backup_retention_days'，参数: None
+2025-11-30 22:27:02,380 - PetSalesSystem - INFO - 查询执行成功: SELECT id, backup_file, backup_size, backup_time, backup_status FROM backup_records ORDER BY id DESC，参数: None
+2025-11-30 22:27:02,382 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, username, real_name, role, status, created_at, updated_at
+            FROM users
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:29:50,272 - PetSalesSystem - INFO - 系统启动
+2025-11-30 22:29:50,276 - PetSalesSystem - INFO - 自动备份线程启动
+2025-11-30 22:29:50,300 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:30:03,422 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT COUNT(*), MAX(attempt_time) FROM login_attempts 
+            WHERE username = ? AND is_success = 0 AND attempt_time >= ?
+        ，参数: ('admin', '2025-11-30 10:30:03')
+2025-11-30 22:30:03,425 - PetSalesSystem - INFO - 查询执行成功: SELECT id, username, real_name, role, password FROM users WHERE username = ? AND status = 1，参数: ('admin',)
+2025-11-30 22:30:03,704 - PetSalesSystem - INFO - 更新执行成功: DELETE FROM login_attempts WHERE username = ?，参数: ('admin',)，影响行数: 1
+2025-11-30 22:30:03,707 - PetSalesSystem - INFO - 更新执行成功: INSERT INTO login_attempts (username, attempt_time, is_success, ip_address) VALUES (?, ?, ?, ?)，参数: ('admin', '2025-11-30 22:30:03', 1, None)，影响行数: 1
+2025-11-30 22:30:03,724 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.purchase_price, p.selling_price, p.stock_quantity, p.status
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE 1=1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:30:03,725 - PetSalesSystem - INFO - 查询执行成功: SELECT id, name FROM product_categories ORDER BY name，参数: None
+2025-11-30 22:30:03,729 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, customer_code, name, contact_person, phone, email, address, level, credit_limit, status
+            FROM customers
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:30:03,738 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT sr.id, sr.return_code, so.order_code, c.name, sr.return_date, sr.total_amount, 
+                   sr.return_reason, sr.audit_status, sr.process_status
+            FROM sales_returns sr
+            LEFT JOIN sales_orders so ON sr.order_id = so.id
+            LEFT JOIN customers c ON sr.customer_id = c.id
+            WHERE 1=1
+         ORDER BY sr.id DESC，参数: []
+2025-11-30 22:30:03,740 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT so.id, so.order_code, c.name, so.order_date, so.total_amount, so.discount, 
+                   so.actual_amount, so.payment_status, so.order_status
+            FROM sales_orders so
+            LEFT JOIN customers c ON so.customer_id = c.id
+            WHERE 1=1
+         ORDER BY so.id DESC，参数: []
+2025-11-30 22:30:03,743 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.stock_quantity, p.min_stock
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE p.status = 1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:30:03,749 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT product_code, name, spec, unit, stock_quantity, min_stock, updated_at
+            FROM products
+            WHERE 1=1
+         ORDER BY name，参数: []
+2025-11-30 22:30:03,752 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address,
+                   COUNT(DISTINCT so.id) as order_count,
+                   COALESCE(SUM(so.actual_amount), 0) as total_amount,
+                   MAX(so.order_date) as last_order_date
+            FROM customers c
+            LEFT JOIN sales_orders so ON c.id = so.customer_id
+            WHERE 1=1
+         GROUP BY c.id, c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address ORDER BY total_amount DESC，参数: []
+2025-11-30 22:30:03,758 - PetSalesSystem - INFO - 查询执行成功: SELECT id, param_key, param_value, param_name, param_desc FROM system_params ORDER BY id，参数: None
+2025-11-30 22:30:03,763 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:30:03,764 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_interval'，参数: None
+2025-11-30 22:30:03,765 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_time'，参数: None
+2025-11-30 22:30:03,765 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'backup_retention_days'，参数: None
+2025-11-30 22:30:03,768 - PetSalesSystem - INFO - 查询执行成功: SELECT id, backup_file, backup_size, backup_time, backup_status FROM backup_records ORDER BY id DESC，参数: None
+2025-11-30 22:30:03,769 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, username, real_name, role, status, created_at, updated_at
+            FROM users
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:30:03,843 - PetSalesSystem - INFO - 用户 admin 登录成功
+2025-11-30 22:30:03,853 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.purchase_price, p.selling_price, p.stock_quantity, p.status
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE 1=1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:30:03,854 - PetSalesSystem - INFO - 查询执行成功: SELECT id, name FROM product_categories ORDER BY name，参数: None
+2025-11-30 22:30:03,857 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, customer_code, name, contact_person, phone, email, address, level, credit_limit, status
+            FROM customers
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:30:03,862 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT sr.id, sr.return_code, so.order_code, c.name, sr.return_date, sr.total_amount, 
+                   sr.return_reason, sr.audit_status, sr.process_status
+            FROM sales_returns sr
+            LEFT JOIN sales_orders so ON sr.order_id = so.id
+            LEFT JOIN customers c ON sr.customer_id = c.id
+            WHERE 1=1
+         ORDER BY sr.id DESC，参数: []
+2025-11-30 22:30:03,864 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT so.id, so.order_code, c.name, so.order_date, so.total_amount, so.discount, 
+                   so.actual_amount, so.payment_status, so.order_status
+            FROM sales_orders so
+            LEFT JOIN customers c ON so.customer_id = c.id
+            WHERE 1=1
+         ORDER BY so.id DESC，参数: []
+2025-11-30 22:30:03,867 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.stock_quantity, p.min_stock
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE p.status = 1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:30:03,872 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT product_code, name, spec, unit, stock_quantity, min_stock, updated_at
+            FROM products
+            WHERE 1=1
+         ORDER BY name，参数: []
+2025-11-30 22:30:03,876 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address,
+                   COUNT(DISTINCT so.id) as order_count,
+                   COALESCE(SUM(so.actual_amount), 0) as total_amount,
+                   MAX(so.order_date) as last_order_date
+            FROM customers c
+            LEFT JOIN sales_orders so ON c.id = so.customer_id
+            WHERE 1=1
+         GROUP BY c.id, c.customer_code, c.name, c.level, c.contact_person, c.phone, c.address ORDER BY total_amount DESC，参数: []
+2025-11-30 22:30:03,881 - PetSalesSystem - INFO - 查询执行成功: SELECT id, param_key, param_value, param_name, param_desc FROM system_params ORDER BY id，参数: None
+2025-11-30 22:30:03,884 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_enabled'，参数: None
+2025-11-30 22:30:03,885 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_interval'，参数: None
+2025-11-30 22:30:03,886 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'auto_backup_time'，参数: None
+2025-11-30 22:30:03,887 - PetSalesSystem - INFO - 查询执行成功: SELECT param_value FROM system_params WHERE param_key = 'backup_retention_days'，参数: None
+2025-11-30 22:30:03,889 - PetSalesSystem - INFO - 查询执行成功: SELECT id, backup_file, backup_size, backup_time, backup_status FROM backup_records ORDER BY id DESC，参数: None
+2025-11-30 22:30:03,891 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT id, username, real_name, role, status, created_at, updated_at
+            FROM users
+            WHERE 1=1
+         ORDER BY id DESC，参数: []
+2025-11-30 22:30:21,270 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.stock_quantity, p.min_stock
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE p.status = 1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:30:22,036 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT p.id, p.product_code, p.name, c.name, p.brand, p.spec, p.unit,
+                   p.stock_quantity, p.min_stock
+            FROM products p
+            LEFT JOIN product_categories c ON p.category_id = c.id
+            WHERE p.status = 1
+         ORDER BY p.id DESC，参数: []
+2025-11-30 22:30:25,477 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT il.id, p.product_code, p.name, il.change_type, il.change_quantity, 
+                   il.before_quantity, il.after_quantity, u.username, il.operation_time, il.remark
+            FROM inventory_logs il
+            LEFT JOIN products p ON il.product_id = p.id
+            LEFT JOIN users u ON il.operator_id = u.id
+            WHERE 1=1
+         ORDER BY il.operation_time DESC，参数: []
+2025-11-30 22:30:36,100 - PetSalesSystem - INFO - 查询执行成功: 
+            SELECT il.id, p.product_code, p.name, il.change_type, il.change_quantity, 
+                   il.before_quantity, il.after_quantity, u.username, il.operation_time, il.remark
+            FROM inventory_logs il
+            LEFT JOIN products p ON il.product_id = p.id
+            LEFT JOIN users u ON il.operator_id = u.id
+            WHERE 1=1
+         ORDER BY il.operation_time DESC，参数: []
