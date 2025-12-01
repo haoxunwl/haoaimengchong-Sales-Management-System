@@ -57,11 +57,20 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
+## 程序界面
+<img width="893" height="577" alt="屏幕截图 2025-12-01 121500" src="https://github.com/user-attachments/assets/a79a73b1-5240-42fe-8480-f9cc24760e2a" />
+<img width="1272" height="793" alt="屏幕截图 2025-12-01 121518" src="https://github.com/user-attachments/assets/709c9292-d1fb-4329-9855-a70582e9cee6" />
+<img width="1273" height="791" alt="屏幕截图 2025-12-01 121532" src="https://github.com/user-attachments/assets/f0d19f68-bd83-4161-8284-17d3a153b502" />
+<img width="1273" height="793" alt="屏幕截图 2025-12-01 121539" src="https://github.com/user-attachments/assets/ccefe160-a24d-4f1d-8de4-2ef6e74a63fa" />
+<img width="1274" height="794" alt="屏幕截图 2025-12-01 121547" src="https://github.com/user-attachments/assets/92268298-eca4-4374-b22c-7b75da5bb0bf" />
+<img width="1276" height="794" alt="屏幕截图 2025-12-01 121553" src="https://github.com/user-attachments/assets/9c8d2cb8-86e3-4d8a-9fe3-5c71f3664128" />
+<img width="1275" height="792" alt="屏幕截图 2025-12-01 121559" src="https://github.com/user-attachments/assets/18843d0b-5d01-4440-ba85-c509623ea0e7" />
+<img width="1274" height="794" alt="屏幕截图 2025-12-01 121606" src="https://github.com/user-attachments/assets/771f3db0-05a4-43b1-9be7-dd4f290ca6bb" />
 
 ## 初始账号
 
 - **用户名**: admin
-- **密码**: 123456
+- **密码**: 1234567
 
 ## 项目结构
 
@@ -121,11 +130,11 @@ python main.py
 
 ## 联系方式
 
-- **公司名称**: 浩讯亿通
-- **联系电话**: 400-123-4567
-- **邮箱**: info@haoxun.com
-- **地址**: 北京市朝阳区科技园区
+- **公司名称**: 烟台浩讯网络有限责任公司
+- **联系电话**: 151-0645-1736
+- **邮箱**: zhangyuhao@haoxun.cc
+- **地址**: 山东省烟台市
 
 ## 版权信息
 
-© 2025 浩讯亿通. 保留所有权利.
+© 2025 浩讯网络. 保留所有权利.
